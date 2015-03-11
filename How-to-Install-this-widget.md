@@ -1,0 +1,1 @@
+To install this widget please download the repository, extract files and run it in your browser!
